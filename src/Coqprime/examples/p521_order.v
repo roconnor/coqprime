@@ -16,7 +16,7 @@ apply (Pocklington_refl
       263972261700527504617708007189718829527549267974444085425041619907945058932047759479934587125846537721296206924112759888006068485495351458281170841220904742
       1582314714286270432784755430989609327612141275038905324206868377868698702427872909112849041693872009548514625200244995302329422923410866324624658026361942207)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime1:
@@ -34,7 +34,7 @@ apply (Pocklington_refl
       264864744501988817562442304159041996745590120699746268134074832764203188756567973817899669677494618953606095343713053402081548609876787428244715406876011025
       232933573550790223424439026143423018423099271047284125581842823424939475198547918392118656629562526041360288629933753755045318346909101913636097253885051496)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime2:
@@ -52,7 +52,7 @@ apply (Pocklington_refl
       64
       4096)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime3:
@@ -70,7 +70,7 @@ apply (Pocklington_refl
       0
       3707121612335341407526277815653515716039187316150194052966177579896278358282764224654649829592076720584957642812845991435131650276086453486)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime4:
@@ -88,7 +88,7 @@ apply (Pocklington_refl
       0
       15666733218366788236945883409657070079567770078687351727664090614076789370939374635684111813939422477291227790571503833397068898973)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime5:
@@ -106,7 +106,7 @@ apply (Pocklington_refl
       202095
       4538043225)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime6:
@@ -124,7 +124,7 @@ apply (Pocklington_refl
       141572
       5010657796)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime7:
@@ -142,7 +142,7 @@ apply (Pocklington_refl
       90
       900)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime8:
@@ -160,7 +160,7 @@ apply (Pocklington_refl
       437713043018021673636634251421516993545444908942098540893941525007317036036149512712851136122803596891313
       638357871117018552515472792785004075377708965286145702925140534879034713863506672923041377655811139862717)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime9:
@@ -178,7 +178,7 @@ apply (Pocklington_refl
       0
       85037644490563477589965646728425872085484551354510413823244206902834016030386155876306468682401495)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime10:
@@ -196,7 +196,7 @@ apply (Pocklington_refl
       316340403037837674414701752077369492764139413327997446288993140593169832771204500566568
       474510604556756511622052628116054239146209119991996169433489710889754749156806750849852)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime11:
@@ -214,7 +214,7 @@ apply (Pocklington_refl
       0
       393854452627984393437455811613619016863044797042425971202445918321203804489475823)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime12:
@@ -232,7 +232,7 @@ apply (Pocklington_refl
       1392
       53824)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime13:
@@ -250,7 +250,7 @@ apply (Pocklington_refl
       3
       9)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime14:
@@ -268,7 +268,7 @@ apply (Pocklington_refl
       12639376714659580114081674646785891235732586497972205
       16315206735554622179598696388958807583335925803017838)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime15:
@@ -286,7 +286,7 @@ apply (Pocklington_refl
       1431
       2047761)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime16:
@@ -304,7 +304,7 @@ apply (Pocklington_refl
       0
       521284)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime17:
@@ -322,7 +322,7 @@ apply (Pocklington_refl
       0
       3682867338163232138295410103154)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime18:
@@ -340,7 +340,7 @@ apply (Pocklington_refl
       1360782118756499506626505
       850488824222812191641616)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime19:
@@ -358,7 +358,7 @@ apply (Pocklington_refl
       3
       9)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 
 Lemma p521_order_prime20:
@@ -376,7 +376,7 @@ apply (Pocklington_refl
       83337849434
       2038383785)
      ((Proof_certif _ H) :: nil)).
-native_cast_no_check (refl_equal true).
+vm_cast_no_check (refl_equal true).
 Time Qed.
 Lemma p521_order_prime21 : prime 1341617.
 Proof.
@@ -385,7 +385,7 @@ Proof.
         ((Proof_certif 71 prime71) ::
          (Proof_certif 2 prime2) ::
           nil)).
- native_cast_no_check (refl_equal true).
+ vm_cast_no_check (refl_equal true).
 Qed.
 
 
